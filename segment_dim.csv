@@ -1,0 +1,7 @@
+segment,sort_order,color_hex,recommended_action
+New High Value,1,#14B8A6,Convert to 2nd order: welcome offer + cross-sell within 30-60 days
+Loyal Repeat Buyers,2,#2563EB,"Protect: loyalty perks, early access, referral program"
+New Customers,3,#93C5FD,"Nurture: onboarding emails, low-friction 2nd purchase incentive"
+At Risk High-Value,4,#F59E0B,Win back first: personalised discount on past categories (40% of revenue)
+Lapsed Repeat Buyers,5,#EF4444,"Reactivate: 'we miss you' campaign, they have bought repeatedly before"
+Lost/Low-Value,6,#94A3B8,Low priority: cheap automated campaigns only
